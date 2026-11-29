@@ -105,17 +105,6 @@ A task management application featuring projects, assignments and Kanban workflo
 
 ---
 
-### `04 — GITHUB INSIGHTS`
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Charandhana&show_icons=true&hide_border=true&theme=transparent&title_color=5ED6C3&icon_color=5ED6C3&text_color=BBC7D1" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charandhana&layout=compact&hide_border=true&theme=transparent&title_color=5ED6C3&text_color=BBC7D1" />
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Charandhana&bg_color=00000000&color=5ED6C3&line=5ED6C3&point=FFFFFF&hide_border=true" />
-
-</div>
 
 ---
 
