@@ -103,12 +103,11 @@ A task management application featuring projects, assignments and Kanban workflo
 </tr>
 </table>
 
----
 
 
 ---
 
-### `05 — CURRENT MISSION`
+### `04 — CURRENT MISSION`
 
 ```text
 [01] Strengthen Python and Django skills
@@ -120,7 +119,7 @@ A task management application featuring projects, assignments and Kanban workflo
 
 ---
 
-### `06 — CONNECT WITH ME`
+### `05 — CONNECT WITH ME`
 
 <div align="center">
 
